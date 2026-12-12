@@ -101,17 +101,6 @@ Ví dụ:
 [12/12/2026, 08:02:00] GET /stats
 ```
 
-### Ảnh kết quả trên localhost
-
-Thêm ảnh chụp màn hình vào các vị trí sau:
-
-1. Ảnh giao diện trang chủ.
-2. Ảnh trang tin tức.
-3. Ảnh trang quản trị.
-4. Ảnh trang thống kê.
-5. Ảnh kết quả truy cập bị từ chối 403.
-6. Ảnh Terminal hiển thị nhật ký truy cập.
-
 ## 6. Triển khai website lên hosting miễn phí
 
 Sử dụng dịch vụ Render để triển khai ứng dụng Node.js.
@@ -136,21 +125,6 @@ Các bước thực hiện:
 9. Truy cập đường link website được Render cung cấp.
 10. Kiểm tra các trang và quan sát Server Logs trên Render.
 
-**Link website đã triển khai:**
-
-Chưa triển khai.
-
-**Link GitHub:**
-
-Chưa cập nhật.
-
-### Ảnh triển khai hosting
-
-Bổ sung ảnh chụp:
-
-- Quá trình Deploy trên Render.
-- Website chạy thành công.
-- Server Logs khi có người truy cập.
 
 ## 7. Kết luận
 
